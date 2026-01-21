@@ -5,7 +5,6 @@
 ### 💻 Senior Full Stack Developer | ☁️ Azure Cloud Architect | 🚀 Tech Enthusiast
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-saqib-khan/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saqib.khan@live.com)
 [![Location](https://img.shields.io/badge/Dublin-Ireland-green?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Dublin)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SaqibKhan&color=blueviolet&style=for-the-badge)
